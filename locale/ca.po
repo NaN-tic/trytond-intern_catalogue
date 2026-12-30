@@ -171,3 +171,19 @@ msgstr "En espera"
 msgctxt "view:stock.shipment.internal:"
 msgid "Create Moves"
 msgstr "Crea moviments"
+
+msgctxt "field:stock.shipment.internal.catalog_line,move_state:"
+msgid "Move State"
+msgstr "Estat de l'assentament"
+
+msgctxt "field:stock.shipment.internal.catalog_line,moves:"
+msgid "Moves"
+msgstr "Moviments"
+
+msgctxt "model:stock.shipment.internal-stock.location.catalogue,string:"
+msgid "Stock Shipment Internal - Stock Location Catalogue"
+msgstr "Albarà intern - Catàleg d'ubicacions"
+
+msgctxt "model:stock.shipment.internal.catalog_line,string:"
+msgid "Stock Shipment Internal Catalog Line"
+msgstr "Línia del catàleg d'albarans interns"
